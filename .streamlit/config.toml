@@ -7,3 +7,5 @@ textColor = "#172033"
 
 [server]
 headless = true
+# Avoid inotify exhaustion on hosted Linux containers.
+fileWatcherType = "none"
